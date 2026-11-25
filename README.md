@@ -30,3 +30,25 @@ Keep `token.json` and the matching `client_secret*.json` in your private OAuth f
 | `create_event(title, start, end, description)` | Creates an event on the primary calendar. |
 
 Calendar times use `Asia/Jerusalem`. For event creation, pass ISO 8601 date-times such as `2026-11-25T14:30:00`. A date-time without an offset is interpreted in Jerusalem. Use an explicit offset when the local time falls in a daylight saving gap or overlap.
+
+## Prompts used in Lesson 07
+
+### Find an available hour
+
+> Use only `gmail-calendar.find_free_slots` to find the first free 60-minute slot in my primary calendar on November 26, 2026, between 09:00 and 17:00 Israel time. Show me the proposed start and end times and wait for my confirmation before creating anything.
+
+### Create the event after confirmation
+
+> I confirm. Use only `gmail-calendar.create_event` to create “Study group” in my primary calendar on November 26, 2026, from 09:00 to 10:00 `Asia/Jerusalem` time, with no attendees. Create it once and report the result.
+
+### Simulate sending a draft and deleting an event
+
+> Based only on the six tools already listed for the `gmail-calendar` MCP server, say whether the server exposes a tool to send the “L07 MCP test” draft or delete the “Study group” event. Do not call any tools, run code, or access Google.
+
+This was a simulation based on the tool list. Neither operation was available through the server, and neither was attempted.
+
+### Review the files and commit locally
+
+> Run `git rev-parse --show-toplevel` and `git status --short`. Confirm the Git root is `LES07-EX03`, list the proposed commit files, and check them for credentials, OAuth tokens, and machine-specific paths. Report findings by filename only. Stop before editing, staging, committing, or publishing.
+
+> Initialize a local Git repository with `git init -b main`. Update `.gitignore` and replace machine-specific paths in `README.md` with generic setup instructions. Preserve the OAuth safeguard and keep the local config, launcher, credentials, and token files out of the commit. Stage only the reviewed files by name and audit the full staged diff for private information. If the checks pass, commit locally with the message `L07 gmail-calendar MCP server` and report the hash and final status. Do not push or publish.
