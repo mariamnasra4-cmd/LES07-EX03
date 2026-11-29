@@ -126,6 +126,16 @@ This was a simulation based on the tool list. Neither operation was available th
 
 ---
 
+## Successful run
+
+![L07 MCP test draft in Gmail](docs/screenshots/gmail-draft.png)
+
+Gmail Drafts shows the saved **L07 MCP test** draft.
+
+![MCP works event in Google Calendar](docs/screenshots/calendar-event.png)
+
+Google Calendar shows the **MCP works** event.
+
 ## Related documentation
 
 - **[Product Requirements Document (`PRD.md`)](./PRD.md)** — Full product specification, architecture diagrams, tool contracts, OAuth/security model, error handling matrix, and verification criteria.
